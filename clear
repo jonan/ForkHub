@@ -1,0 +1,290 @@
+[33mcfcd0ab9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m ForkHub v1.2.9
+[33m43b910bb[m Update changelog
+[33m7fd2e7a5[m Improve error detection in IssueUriMatcherTest
+[33m3336f8f8[m Remove unused method
+[33m0e41ff38[m Update Android Gradle plugin to v3.1.0
+[33m3d08722c[m Update Android Design Support Library to v27.1.0
+[33ma40d83b9[m Fix ViewPagerIndicator
+[33m304768ad[m Revert "Optimized reaction for issues load"
+[33m8d8b3d8c[m Update OkHttp to version 3.9.1
+[33mfded9cb2[m Fix bug when opening PR links
+[33m8fb47d7b[m Update Android dependencies to latest SDK (API 27)
+[33mefbd3341[m Updated Turkish localization
+[33mf4bdae95[m Update OkHttp URLConnection to version 3.9.0
+[33mdf10f865[m Atualização no pt-br
+[33m5c3b68ea[m Portuguese Brazilian Update
+[33m560fa15a[m Fix crash when pressing up before an issue hasn't finished loading
+[33m302ebae7[m Don't ignore user selections if it's the current user
+[33m43e3c8cb[m Fix failing test
+[33md7ed8776[m Update changelog
+[33m21749bd6[m Remove repository image from the toolbar
+[33m188c43cb[m Allow going to the parent repository
+[33m88728ef0[m Added support for files with pull reqeust in the URL
+[33m85bdef68[m Added logout ability fix #119
+[33m36c27d5d[m Show reactions in issue and commit comments and improve how they are fetch for issues
+[33m5e37fbf9[m Display reactions for commit's comments
+[33mbcbadc06[m Optimized reaction for issues load
+[33mfd6d7a6b[m Display reactions in issue's comments
+[33m96884e7b[m Update Android dependencies to latest SDK (API 26)
+[33m0d18a6cd[m Fix commit comments always displayed as edited
+[33mc83cfd77[m Use 'sp' when defining text sizes
+[33m570817d9[m Show different icons and texts depending of the state of the review
+[33mf2b6c595[m Add shortcuts for viewing the issue dashboard and notifications
+[33m1c7f3a1f[m Hide 'duplicate' events as they don't have enough information yet
+[33md23a453b[m Update changelog
+[33maed5ee3a[m Update CodeMirror to v5.27.4
+[33m9b352962[m Translation Portuguese (Portugal) added
+[33m4c4f43cd[m Portuguese Brazilian Update
+[33me56ce3d0[m Update all dependencies
+[33m064b5108[m updated russian locale
+[33me50777e7[m Update Android Design Support Library to v25.3.1
+[33mb79dc514[m Update Gradle Plugin to v2.3.1
+[33mde36e9ba[m Portuguese Brazilian Update
+[33m98fbbfbc[m Updated german translation
+[33m9d86b665[m ForkHub v1.2.8
+[33mc8021860[m Update changelog
+[33m1f68fdf3[m Show the 'reviewed' and 'review_dismissed' events
+[33m1b1589c2[m Update Android Design Support Library to v25.3.0
+[33m0d8f87af[m Update zh_CN strings
+[33m0c67c580[m Revert "Try to always use the default browser"
+[33m3e446e95[m ForkHub v1.2.7
+[33md6fd1ef9[m Update changelog
+[33m5fe11a1f[m Fix HomePagerAdapter so it doesn't constantly recreate the fragments
+[33m04c28d24[m Update Android Design Support Library to v25.2.0
+[33m7fa95ede[m Update Gson to v2.7
+[33m343a81ae[m Update Gradle
+[33m213f3bdb[m Disable non-material zoom buttons and enable double tap to zoom
+[33m5a4281f3[m Make links clickable in the preview view
+[33mcbb86b72[m Make preview view scrollable
+[33m55a9d511[m Portuguese Brazilian Update
+[33m8e6adec1[m Make some issue events clickable
+[33mdfddeaa9[m Minor UI improvements to the login activity
+[33mdba5af98[m Improved Intent to Launch Playstore to rate the aplication
+[33m3efb0c90[m Fix wrong strings
+[33md37fdb08[m Update changelog
+[33m1053441c[m Ignore project related events for now, as the API gives no extra information
+[33m413d1e42[m Update Android dependencies to latest SDK (API 25)
+[33m550984e4[m Fix HomePagerAdapter after updating dependencies
+[33m2699322f[m Fix dialog themes
+[33m9d57f9e7[m Update Android SDK dependencies to API 25
+[33m66af3a47[m Update icons for reactions
+[33m9673829b[m Update OkHttp URLConnection to version 3.6.0
+[33m1449816f[m Portuguese Brazilian Update
+[33m95919674[m Add support for repository projects
+[33m20109988[m Add new activity to show projects
+[33m86e4f804[m Added basic fragment to show the projects of a repository
+[33m47849066[m Use Retrofit to load Teams
+[33m3a973303[m Create new PagedItemFragment to be used when using the new Retrofit services
+[33m1668b537[m Update changelog
+[33mc5fdbb0c[m Try to always use the default browser
+[33m5adee51d[m Show the 'commit-commented' issue event
+[33m61111972[m Fix badge size in the README file
+[33m552c00da[m Updated german translation
+[33m98647be9[m Portuguese Brazilian Revision
+[33ma17008a8[m Fix hardcoded string
+[33mfee504e3[m ForkHub v1.2.6
+[33mf0cc7323[m Show more types of issue events
+[33m24ce2f6b[m Update changelog
+[33m426407ab[m Show the 'review_requested' and 'review_request_removed' events
+[33m036e3150[m Show the 'cross-referenced' event
+[33mb6983cb0[m Fix comment edition
+[33maf0d2ad4[m Separate the adapters for gist and issue comments
+[33mfbb22ae8[m Show the 'line-commented' event and remove old reviews
+[33me909871d[m Show the 'committed' event
+[33m2ed4743c[m Use the Timeline API to fetch issue comments.
+[33m73491fc3[m Ignore the events 'line-commented' and 'reviewed'
+[33mb6d30348[m Update Play Store information
+[33m1791b8a7[m ForkHub v1.2.5
+[33m9a22b145[m Add dialog to rate ForkHub in the Play Store
+[33m3aef3269[m Improve the Issue Dashboard to better reflect GitHub's behaviour
+[33m0b404012[m Show the search icon in the keyboard when searching
+[33mc7f6c00b[m Update Android Gradle plugin to v2.2.3
+[33mab16808e[m Update OkHttp URLConnection to version 3.5.0
+[33md299d971[m Remove Travis CI
+[33m296f5fbf[m Update changelog
+[33mc23f165d[m Update values-tr/strings.xml
+[33m008ae37e[m Add Portuguese Brazilian Language
+[33mf560e14b[m Update changelog
+[33m029a655e[m Improve the margins for issue reactions
+[33m6b06364d[m Reuse the main HTTP client and services
+[33mb701dfb1[m Update some dependencies
+[33m41af9209[m Update gradle-play-publisher to v1.1.5
+[33maf742ae4[m Added basic support for showing reactions in issues.
+[33m88cbcf65[m Show issue reactions
+[33m7fb5287e[m Create basic view to show reactions
+[33mbf300dc5[m Update Android Gradle plugin to v2.2.0
+[33m229ba0a9[m Swedish translation fix
+[33m058c217b[m ForkHub v1.2.4
+[33mf40627c9[m Update changelog
+[33m1e1a5983[m Make sure the AvatarLoader never crashes when receiving null values
+[33me3b42266[m Fix bug and crash in CommitUriMatcher
+[33m7b875f61[m Add Travis CI integration back
+[33m553f181f[m Fix NullPointerException
+[33m9d1a51ad[m Check for null timeline events
+[33m8b014a93[m Update polish translation
+[33m313592b0[m Open the corresponding pull request when clicking on a review event
+[33m64485465[m ForkHub v1.2.3
+[33m79626780[m Fix crash when opening a notification that has no URL
+[33m07de219e[m Update Gradle to v2.14.1
+[33mffd605a3[m Update changelog
+[33m0b585222[m Improve issue sharing text
+[33me0fca6e2[m Fix NullPointerException
+[33m9532a2ce[m Fix NullPointerException
+[33m506ccf51[m Fix crash when showing a comment from a deleted user
+[33m6cfc92a0[m Fix crash when trying to open in browser before full load
+[33m9b364983[m Update OkHttp URLConnection to version 3.4.0
+[33m25b999fb[m Remove blue background of the menu panel
+[33m6b71735c[m Update Egit to latest version
+[33m378fe2f7[m Add option to open users, repos and issues in external browser.
+[33me2b277d0[m Fix some uri matcher tests
+[33m22d3b3ec[m Increase minimun SDK version to API 19
+[33m82757aa5[m Use the server's default pagination in all the new requests
+[33m0bc2fa7b[m Add pagination to Notifications
+[33m058e58c5[m Fix bug in pagination
+[33m10b0b7c5[m Update request headers
+[33md96a54cc[m Start using the new Timeline API and some minor improvements to the issue view.
+[33mc9d57539[m Show the old and new titles in the rename event
+[33mb624bfa0[m Align issue event icons
+[33mf49093d6[m Show when a commit has been edited
+[33m3e4ef4e1[m Add pagination support to issue events
+[33m0548a3e2[m Remove the 'referenced' event before a merge
+[33me9043a89[m Use the new Timeline API when fetching issue events
+[33m513f3eff[m Update changelog
+[33m00854b3e[m Update Retrofit to v2.1.0
+[33ma971fe2c[m Improve notification adapter to better see which notifications are unread
+[33mddefddb8[m Improve user and repository search by using the new API and adding pagination.
+[33m655efaf3[m Add all the search improvements to repository search
+[33m49d568fe[m Add pagination to the user search activity
+[33me40d9600[m Use new search API when searching for users.
+[33m3cda5a56[m Update Android Gradle plugin
+[33m56324a25[m Import the normal repo layout inside repo_item
+[33m8a370723[m ForkHub v1.2.2
+[33m02a9d1b7[m Don't try to mark as read a notification if it's already read
+[33m267fb9ab[m Improve how 'public' events are shown in the news feed
+[33mdf1672f2[m Update changelog
+[33md0b944a7[m Show unread notifications
+[33m1176451b[m Mark notifications as read when opening them
+[33meb2761fa[m Highlight unread notifications
+[33m355257c4[m Update CodeMirror to v5.15.2
+[33m0298e463[m Remove wrong translations
+[33m491ece16[m Show an icon for notifications of type 'Release'
+[33m1d573bd5[m Add a new activity to show notifications
+[33m4fb667f4[m Add new activity to show notifications
+[33mfee4e8f2[m Add all the API objects needed to fetch the user's notifications
+[33mb66d344f[m Add basic Retrofit client
+[33m897e8011[m Update Design Support Library to v23.4.0
+[33mf12fe8e0[m Show a link to the root folder in the code browser
+[33m780bd5c2[m Update Gradle plugin
+[33m1a4f12b8[m ForkHub v1.2.1
+[33mc66e5360[m Update changelog
+[33m754a6be4[m Show review events in pull requests
+[33m0a9c2086[m Update User-Agent
+[33m3d45fd56[m Move call inside if statement
+[33m44f2b21c[m Minor improvement to the headers creation of the repositories tab
+[33mef548343[m Revamped search interface to use the support library SearchView
+[33m60efffc9[m Center icons in PR information verticaly
+[33mabdcfe1c[m Fix crash when a pull request has a null base
+[33mecd8e491[m Improve support for commit and commit compare URLs
+[33md731421b[m Show who changed the assignee of an issue
+[33m010a4304[m Use Material Design icons in the toolbar
+[33mff188bc8[m Remove all low-res icons
+[33mcbcb4da4[m Upgrade Android Gradle plugin
+[33mdd1379f9[m Improve how GitHub links are opened
+[33m1b10f12e[m Update changelog
+[33mebd3dd7f[m Add tests for the new supported URLs
+[33m4ab634bf[m Improve support for user and organization URLs
+[33m9d0a258a[m When we can't open a link, try to open it in a browser
+[33me7900c7a[m Only open links if we find an exact match for the intent
+[33mf0dcc10b[m Move UriLauncherActivity to ui package and delete UrlMatcher
+[33m40234f3f[m Change a view id that was sometimes causing conflicts
+[33ma228fe5c[m Polish translation
+[33mde0e73b0[m Update F-Droid badge
+[33m5559db00[m ForkHub v1.2.0
+[33m87f08da2[m New app icon in proper resolutions
+[33m5ca7e565[m Update changelog
+[33mf0709e54[m Add support for Teams
+[33mf9918ae6[m Create an activity to show a team's information
+[33m500ae949[m Only show the 'Teams' tab if the user is a member of the organization
+[33m50c4a3ef[m Show teams in the home activity
+[33m1eb41beb[m New tab added to show the teams inside an organization
+[33ma5037f6e[m Fix some issues in the organization view
+[33m7d4b70d1[m Fix API request for getting an organization's repos
+[33m2905a694[m Make sure we know the type of a user before loading the UserViewActivity
+[33me563e499[m Change the sign up link
+[33m48b726bc[m Update Octicons to v3.5.0
+[33m440c6562[m Change two view ids that where sometimes causing conflicts
+[33m1e2e557c[m Add an up button to EditIssueActivity
+[33maed0e9ea[m Highlight number of comments in commits and gists when greater than zero
+[33mc9b21109[m Reduce the size of the logging tag in AccountAuthenticator (can be at most 23 chars)
+[33m83067e31[m Add dialog to star ForkHub
+[33m1b358a17[m Improve organizations view
+[33m947305ff[m Remove 'follow' context menu for organizations
+[33m62233e83[m Show 'members' tab when the user is an organization and hide useless ones.
+[33mb1f5f737[m Move all tasks to the 'core' package
+[33md8031657[m Add support for issue templates
+[33m0b84e620[m Update CodeMirror to v5.13.0
+[33mab785963[m Remove all icons show in the toolbar
+[33m9bfd8149[m Remove old icons
+[33mc4d50643[m Show starred repos in the home and user activities
+[33mf9d74734[m Show your starred repos in the home activity
+[33m9940e455[m Show a user's starred repos
+[33m80ef9761[m Remove unnecessary style value
+[33mf7fd4140[m Update Design Support Library to v23.2.1
+[33m35258672[m Removed icons from menu items with showAsAction=never; deleted corresponding drawables
+[33meb065b6e[m Removed unused resources as suggested by Android Lint
+[33ma5a1d374[m Highlight number of comments in an issue when greater than zero
+[33m6781be6d[m Show if a pull request is mergeable or not
+[33m040b33ae[m Changed deprecated methods to their updated equivalents
+[33maa8cd141[m Updated toolbar styling
+[33mcca020b9[m Update changelog
+[33m35d81464[m Upgrade to Android Support Library v23.2.0
+[33ma5b96777[m Remove useless code
+[33m2ba22c0a[m Make avatars in the issue view clickable
+[33m5afa4141[m Stop using the deprecated WatcherService
+[33m60d4b0a6[m Update OkHttp to v2.7.5
+[33m01a0a556[m Update the README.md file
+[33m1cd26086[m Center tabs when they are not scrollable
+[33m942a7bac[m Update OkHttp to the latest bugfix release
+[33m3ac74d54[m Update Korean Translation
+[33m17d7eed1[m Update EGit to the latest stable version
+[33ma9dc2f24[m ForkHub v1.1.1
+[33maf0e70b7[m Show release events in the news feed.
+[33m2f087dfa[m Update CHANGELOG.md
+[33m6258f0cc[m Update OkHttp to v2.7.0
+[33m4e3276fb[m Update Android SDK dependencies
+[33m44b99f98[m Use hardware acceleration everywhere.
+[33m173778ed[m Update the gist menu when changing gists.
+[33m79ec1d9c[m Use the 'switch' statement to make the code more readable
+[33m3f53975c[m 'showcases' and 'trending' are not valid usernames
+[33m3dc26607[m Removed unused & depreciated constructor of WebView
+[33mbac5a140[m Don't load issue images in Froyo as it crashes the app.
+[33mfee56443[m Fix autocomplete popup shadow in some devices
+[33mac5da144[m Add F-Droid link to the README
+[33mff25d864[m Change the background of the menu panel so the text is readable.
+[33m68351431[m Fix invalid padding value
+[33m0a6c614e[m Change the color of the autocomplete popup so the text is readable.
+[33m81437566[m New Material Design inputs in the login screen.
+[33me9d55601[m Minor improvement to the style of the new TextInputLayout
+[33md7916842[m Use TextInputLayout for login screen
+[33m1793b4af[m Fix bug when objects have same name but different case
+[33me8b2c732[m 'logos' is not a valid username
+[33m04adc74e[m Fix crash when the actor is null
+[33m9bbe763d[m Fix bug when a repository has two files with same name but different case.
+[33m4bcaca3a[m Fix rendering of some markdown files
+[33m4148a954[m Update OkHttp to v2.6.0
+[33me70f10af[m Update Play Store icon
+[33mc1d4663e[m If an issue is closed from a commit, show the commit in the event.
+[33mff607f5e[m Don't show references to nonexistent commits in issues
+[33m80856607[m Fix wrong placement of some files
+[33mea5e6b4a[m Update Octicons to v3.2.0
+[33m22b75b5a[m ForkHub v1.1.0
+[33m3a638595[m Update CHANGELOG.md
+[33mafba483d[m Change the press state background only on versions with the ripple effect
+[33m2f561372[m Improved some news feed messages
+[33m7f2f2f9a[m Update Play Store information and images
+[33me9df3ea1[m New button to report an issue directly to ForkHub.
+[33m5d7f45e9[m Update the intent after updating the repository so child fragments can access the newest information
+[33mb6c926bb[m Properly open links to a repository's issues or pull requests
+[33m6fdb3a03[m Show pull request on repositories that have issues disabled
+[33m944ac66f[m No need to define a background for list items in normal state
+[33mc2421788[m Don't
